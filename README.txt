@@ -18,5 +18,5 @@ Important
 - Keep index.html, transformation.mp4, transformation-poster.jpg, and
   favicon.svg together in the same folder.
 - WhatsApp buttons currently point to 070 686 6700.
-- The displayed program price is Rs. 210,000.
+- The displayed program price is Rs. 300,000.
 
