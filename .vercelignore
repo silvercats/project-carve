@@ -1,0 +1,4 @@
+# Kept out of the published site
+.env*
+game-preview.html
+interactive-concepts.html
