@@ -1,6 +1,13 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<!-- Google tag (Tag Manager container GTM-MHXJHTVM -> Google Analytics property G-VHRM9NEJ7R) -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MHXJHTVM"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script>document.documentElement.classList.add('js');</script>
@@ -692,21 +699,8 @@ footer .brand { color: var(--paper); }
   var WA_NUMBER = '94706866700';
   var DEFAULT_TEXT = "Hi Haritha, I'd like to see if Project Carve is right for me.";
 
-  // Google Analytics 4: paste your measurement ID (G-XXXXXXXXXX) here to count visits,
-  // WhatsApp clicks and fit-check completions. While it is empty, nothing is tracked.
-  var GA_ID = '';
-
-  if (GA_ID) {
-    var tag = document.createElement('script');
-    tag.async = true;
-    tag.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
-    document.head.appendChild(tag);
-    window.dataLayer = window.dataLayer || [];
-    window.gtag = function () { window.dataLayer.push(arguments); };
-    window.gtag('js', new Date());
-    window.gtag('config', GA_ID);
-  }
-
+  // Analytics: the Google tag in <head> (Tag Manager container) loads Google Analytics and defines
+  // gtag(). Do not add a second Google tag here. Custom events below go through that same gtag().
   function track(name, params) {
     if (window.gtag) window.gtag('event', name, params || {});
   }
