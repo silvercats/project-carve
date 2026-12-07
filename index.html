@@ -207,6 +207,13 @@ html[lang="ta"] .btn { font-size: 14px; }
 .diptych figcaption em { font: italic 400 25px/1.25 var(--serif); }
 .diptych figcaption span { margin-top: 2px; color: var(--ink-faint); font-size: 14px; }
 
+/* Why the name: a man carving his own shape out of stone */
+.carve { background: var(--white); overflow: hidden; }
+.carve .diff-photo { order: 2; }
+.pair.carve-photo { transform: rotate(1.5deg); }
+.carve-photo img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: 24% center; }
+.pair.carve-photo figcaption { justify-content: center; text-align: center; }
+
 /* Why it's different, 1 and 2: a photo pair beside one clear point */
 .diff { background: var(--paper-2); overflow: hidden; }
 .diff.alt { background: var(--paper); }
@@ -320,8 +327,9 @@ footer .brand { color: var(--paper); }
   .hero-grid { grid-template-columns: 1fr; grid-template-rows: none; grid-template-areas: "eyebrow" "title" "visual" "cta" "sub" "fact"; }
   .diptych { max-width: 520px; margin: 30px auto 0; }
   .diff-grid, .help-grid, .price-grid { grid-template-columns: 1fr; gap: 40px; }
-  .diff.alt .diff-photo { order: 0; }
+  .diff.alt .diff-photo, .carve .diff-photo { order: 0; }
   .diff-photo { max-width: 560px; }
+  .pair.carve-photo { transform: none; }
   .pair, .diff.alt .pair { transform: none; }
   .coach { order: 2; display: flex; align-items: center; gap: 18px; }
   .coach img { flex: none; width: 92px; height: 92px; aspect-ratio: auto; border-radius: 50%; object-position: center 20%; }
@@ -366,6 +374,7 @@ footer .brand { color: var(--paper); }
   .pair-photos { gap: 6px; }
   .pair figcaption { font-size: 20px; padding: 12px 2px 6px; }
   .pair figcaption span { font-size: 10px; letter-spacing: .2em; }
+  .carve-photo img { aspect-ratio: 1 / 1; object-position: 14% center; }
   .diff-copy h2, .help-copy h2 { font-size: clamp(29px, 8.2vw, 38px); }
   .months { margin-top: 22px; }
   .months li { grid-template-columns: 84px 1fr; gap: 10px; font-size: 20px; }
@@ -463,6 +472,22 @@ footer .brand { color: var(--paper); }
       <p class="btn-note">2-minute fit check · 5 questions · free</p>
     </div>
     <p class="hero-fact"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4.2 4.2L19 6.8"></path></svg><span>Real food. No protein powders, fat burners or <span class="nowrap">pre-workouts</span>.</span></p>
+  </div>
+</section>
+
+<section class="section carve" id="carve">
+  <div class="wrap diff-grid">
+    <div class="diff-photo reveal">
+      <figure class="pair carve-photo">
+        <img src="active-carving-transformation.webp" width="1536" height="1024" loading="lazy" alt="A stone statue of a man with a hammer and chisel, carving the extra stone off his own body">
+        <figcaption>The idea behind the name</figcaption>
+      </figure>
+    </div>
+    <div class="diff-copy reveal">
+      <p class="eyebrow">Why “Carve”</p>
+      <h2>You carve yourself. <em>I hand you the tools.</em></h2>
+      <p class="lede">A sculptor doesn't add anything. He removes what isn't needed, a little at a time, until the shape shows. We do the same for three months. When we finish, you keep the tools.</p>
+    </div>
   </div>
 </section>
 
