@@ -210,9 +210,29 @@ html[lang="ta"] .btn { font-size: 14px; }
 /* Why the name: a man carving his own shape out of stone */
 .carve { background: var(--white); overflow: hidden; }
 .carve .diff-photo { order: 2; }
-.pair.carve-photo { transform: rotate(1.5deg); }
+.pair.carve-photo { padding: 12px; transform: rotate(1.5deg); }
 .carve-photo img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: 24% center; }
-.pair.carve-photo figcaption { justify-content: center; text-align: center; }
+
+/* What you'll learn: the five skills, laid out like a syllabus */
+.learn { background: var(--paper); }
+.learn-head { max-width: 760px; }
+.learn-head h2 em { display: block; }
+.learn-head .lede { max-width: 600px; }
+.syllabus { list-style: none; margin: 56px 0 0; padding: 0; border-top: 1px solid var(--line); }
+.syllabus > li { display: grid; grid-template-columns: 90px minmax(0, .9fr) minmax(0, 1.1fr); gap: 20px 40px; align-items: start; padding: 34px 0; border-bottom: 1px solid var(--line); }
+.syl-n { color: var(--clay); font: 400 46px/1 var(--serif); font-variant-numeric: lining-nums; }
+.syl-what h3 { font-size: 32px; line-height: 1.15; }
+.syl-what p { margin: 8px 0 0; color: var(--ink-soft); font: italic 400 21px/1.4 var(--serif); }
+.syl-list { list-style: none; margin: 4px 0 0; padding: 0; display: grid; gap: 10px; }
+.syl-list li { display: flex; gap: 12px; align-items: flex-start; color: var(--ink-soft); font-size: 16px; line-height: 1.6; }
+.syl-list svg { width: 16px; min-width: 16px; margin-top: 5px; fill: none; stroke: var(--sage); stroke-width: 2; }
+.learn-end { margin: 52px auto 0; max-width: 760px; text-align: center; text-wrap: balance; font: 400 clamp(26px, 2.6vw, 36px)/1.25 var(--serif); }
+.learn-end em { display: block; color: var(--clay); }
+html:not([lang="en"]) .syl-n { font-family: "Cormorant Garamond", Georgia, serif; }
+html:not([lang="en"]) .syl-what h3 { font-size: 24px; line-height: 1.35; }
+html:not([lang="en"]) :is(.syl-what p, .learn-end) { font-style: normal; line-height: 1.5; }
+html:not([lang="en"]) .syl-what p { font-size: 17px; }
+html:not([lang="en"]) .learn-end { font-size: clamp(21px, 2.2vw, 28px); }
 
 /* Why it's different, 1 and 2: a photo pair beside one clear point */
 .diff { background: var(--paper-2); overflow: hidden; }
@@ -330,6 +350,8 @@ footer .brand { color: var(--paper); }
   .diff.alt .diff-photo, .carve .diff-photo { order: 0; }
   .diff-photo { max-width: 560px; }
   .pair.carve-photo { transform: none; }
+  .syllabus > li { grid-template-columns: 70px 1fr; }
+  .syl-list { grid-column: 2; }
   .pair, .diff.alt .pair { transform: none; }
   .coach { order: 2; display: flex; align-items: center; gap: 18px; }
   .coach img { flex: none; width: 92px; height: 92px; aspect-ratio: auto; border-radius: 50%; object-position: center 20%; }
@@ -375,7 +397,18 @@ footer .brand { color: var(--paper); }
   .pair figcaption { font-size: 20px; padding: 12px 2px 6px; }
   .pair figcaption span { font-size: 10px; letter-spacing: .2em; }
   .carve-photo img { aspect-ratio: 1 / 1; object-position: 14% center; }
+  .pair.carve-photo { padding: 8px; }
   .diff-copy h2, .help-copy h2 { font-size: clamp(29px, 8.2vw, 38px); }
+  .syllabus { margin-top: 34px; }
+  .syllabus > li { grid-template-columns: 44px 1fr; gap: 14px 8px; padding: 26px 0; }
+  .syl-list { grid-column: 1 / -1; }
+  .syl-n { font-size: 32px; }
+  .syl-what h3 { font-size: 27px; }
+  .syl-what p { font-size: 19px; }
+  .syl-list li { font-size: 15px; }
+  .learn-end { margin-top: 38px; text-align: left; }
+  html:not([lang="en"]) .syl-what h3 { font-size: 21px; }
+  html:not([lang="en"]) .syl-what p { font-size: 16px; }
   .months { margin-top: 22px; }
   .months li { grid-template-columns: 84px 1fr; gap: 10px; font-size: 20px; }
   .months span { font-size: 11px; }
@@ -469,7 +502,7 @@ footer .brand { color: var(--paper); }
     <p class="hero-sub">We train together for three months. Along the way you learn how to eat right and how to train without getting hurt, so you can keep going on your own.</p>
     <div class="hero-cta">
       <a class="btn" href="https://wa.me/94706866700?text=Hi%20Haritha%2C%20I%27d%20like%20to%20see%20if%20Project%20Carve%20is%20right%20for%20me.%20(ref%3A%20hero)" data-wa data-fit data-ref="hero" target="_blank" rel="noreferrer">See if it fits you <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"></path></svg></a>
-      <p class="btn-note">2-minute fit check · 5 questions · free</p>
+      <p class="btn-note">2-minute fit check · 5 questions</p>
     </div>
     <p class="hero-fact"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4.2 4.2L19 6.8"></path></svg><span>Real food. No protein powders, fat burners or <span class="nowrap">pre-workouts</span>.</span></p>
   </div>
@@ -480,7 +513,6 @@ footer .brand { color: var(--paper); }
     <div class="diff-photo reveal">
       <figure class="pair carve-photo">
         <img src="active-carving-transformation.webp" width="1536" height="1024" loading="lazy" alt="A stone statue of a man with a hammer and chisel, carving the extra stone off his own body">
-        <figcaption>The idea behind the name</figcaption>
       </figure>
     </div>
     <div class="diff-copy reveal">
@@ -488,6 +520,69 @@ footer .brand { color: var(--paper); }
       <h2>You carve yourself. <em>I hand you the tools.</em></h2>
       <p class="lede">A sculptor doesn't add anything. He removes what isn't needed, a little at a time, until the shape shows. We do the same for three months. When we finish, you keep the tools.</p>
     </div>
+  </div>
+</section>
+
+<section class="section learn" id="learn">
+  <div class="wrap">
+    <div class="learn-head reveal">
+      <p class="eyebrow">What you'll learn</p>
+      <h2>Five skills. <em>Yours for life.</em></h2>
+      <p class="lede">Not rules to follow forever. The reasons behind them, so you can make your own decisions long after we finish.</p>
+    </div>
+    <ol class="syllabus reveal">
+      <li>
+        <span class="syl-n">01</span>
+        <div class="syl-what"><h3>How weight loss works</h3><p>The science of food, made simple.</p></div>
+        <ul class="syl-list">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4.2 4.2L19 6.8"></path></svg><span>What really makes you gain and lose weight, and why magic diets fail</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4.2 4.2L19 6.8"></path></svg><span>What protein, carbs and fat each do for your body</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4.2 4.2L19 6.8"></path></svg><span>Portions you can judge by eye, with or without counting calories</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4.2 4.2L19 6.8"></path></svg><span>Why cravings and night-time binges happen, and how to stop them</span></li>
+        </ul>
+      </li>
+      <li>
+        <span class="syl-n">02</span>
+        <div class="syl-what"><h3>Meals for real life</h3><p>Built on the food you already eat.</p></div>
+        <ul class="syl-list">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4.2 4.2L19 6.8"></path></svg><span>How to build a plate from rice and curry</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4.2 4.2L19 6.8"></path></svg><span>Planning a week of meals without spending hours on it</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4.2 4.2L19 6.8"></path></svg><span>Eating out, at weddings and at the office without losing track</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4.2 4.2L19 6.8"></path></svg><span>Fitting your favourites in. Nothing is banned.</span></li>
+        </ul>
+      </li>
+      <li>
+        <span class="syl-n">03</span>
+        <div class="syl-what"><h3>How to train</h3><p>Strength and fitness in a few hours a week.</p></div>
+        <ul class="syl-list">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4.2 4.2L19 6.8"></path></svg><span>The few movements that matter most, and how to do each one well</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4.2 4.2L19 6.8"></path></svg><span>Good form, checked by me in every session until you can feel it yourself</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4.2 4.2L19 6.8"></path></svg><span>How to make your workouts harder as you get stronger</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4.2 4.2L19 6.8"></path></svg><span>Training at a gym or at home</span></li>
+        </ul>
+      </li>
+      <li>
+        <span class="syl-n">04</span>
+        <div class="syl-what"><h3>Your own plan</h3><p>So you never need a coach again.</p></div>
+        <ul class="syl-list">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4.2 4.2L19 6.8"></path></svg><span>Writing your own meal plan and workout program</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4.2 4.2L19 6.8"></path></svg><span>Tracking what matters, not only the scale</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4.2 4.2L19 6.8"></path></svg><span>What to change when progress stalls</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4.2 4.2L19 6.8"></path></svg><span>Starting again any time in the future, on your own</span></li>
+        </ul>
+      </li>
+      <li>
+        <span class="syl-n">05</span>
+        <div class="syl-what"><h3>Staying safe</h3><p>Lose weight without hurting yourself.</p></div>
+        <ul class="syl-list">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4.2 4.2L19 6.8"></path></svg><span>Warming up properly, every time</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4.2 4.2L19 6.8"></path></svg><span>How to tell normal effort from pain that means stop</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4.2 4.2L19 6.8"></path></svg><span>Why sleep, stress and rest matter for your weight</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4.2 4.2L19 6.8"></path></svg><span>What to avoid: fat burners, detox teas and <span class="nowrap">two-week</span> miracles</span></li>
+        </ul>
+      </li>
+    </ol>
+    <p class="learn-end reveal">Next time you want to lose weight, you won't need a coach. <em>Not even me.</em></p>
   </div>
 </section>
 
@@ -538,7 +633,7 @@ footer .brand { color: var(--paper); }
   <div class="wrap help-grid">
     <figure class="coach reveal">
       <img src="coach-haritha.webp" width="896" height="1195" loading="lazy" alt="Haritha Jayathunga, founder and coach of Project Carve">
-      <figcaption>Haritha Jayathunga<span>BSc (Hons) Software Engineering · Certified Life Coach, ACCPH UK</span></figcaption>
+      <figcaption>Haritha Jayathunga<span>Weight-loss coach · BSc (Hons) Software Engineering · Certified Life Coach, ACCPH&nbsp;UK</span></figcaption>
     </figure>
     <div class="help-copy reveal">
       <p class="eyebrow">Why it's different · 3 of 3</p>
@@ -558,21 +653,21 @@ footer .brand { color: var(--paper); }
   <div class="wrap price-grid">
     <div class="reveal">
       <p class="eyebrow">The price</p>
-      <h2>One price. <em>Everything included.</em></h2>
-      <p class="lede">No hidden add-ons, and no supplement list waiting after you join.</p>
+      <h2>One price. <em>Skills you keep.</em></h2>
+      <p class="lede">Everything I provide is in this one price. No supplements to buy, and nothing added later.</p>
       <p class="start-label">How you start</p>
       <ol class="start-steps">
-        <li><span>1</span><div><h3>Fit check</h3><p>Five quick questions, then we talk on WhatsApp. Free.</p></div></li>
-        <li><span>2</span><div><h3>First meeting</h3><p>We look at where you're starting from. Rs. 5,000, and it comes off the price if you join.</p></div></li>
-        <li><span>3</span><div><h3>We start</h3><p>Three months, built around your week.</p></div></li>
+        <li><span>1</span><div><h3>First assessment</h3><p>We look at where you're starting from. Rs. 5,000, taken off the price if you join.</p></div></li>
+        <li><span>2</span><div><h3>We start</h3><p>Three months, built around your week.</p></div></li>
       </ol>
-      <p class="not-for">Not for you if you want a crash diet, pills, or a result in two weeks.</p>
+      <p class="not-for">Not for you if you want a magic diet, pills, or a result in two weeks.</p>
     </div>
     <div class="price-card reveal">
-      <p class="price-label">Everything, for 3 months</p>
+      <p class="price-label">The full program · 3 months</p>
       <p class="price">Rs. 300,000</p>
-      <p class="price-terms">Paid once, before you start · no refunds</p>
+      <p class="price-terms">Paid once, before you start · non-refundable</p>
       <ul class="includes">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4.2 4.2L19 6.8"></path></svg><span><strong>All five skills</strong>: food science, meals, training, your own plan and staying safe</span></li>
         <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4.2 4.2L19 6.8"></path></svg><span><strong>Training sessions with me</strong>, about two a week (up to 24)</span></li>
         <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4.2 4.2L19 6.8"></path></svg><span><strong>Your food plan</strong>, built on food you already eat</span></li>
         <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4.2 4.2L19 6.8"></path></svg><span><strong>Your workout plan</strong>, built for your level</span></li>
@@ -581,7 +676,7 @@ footer .brand { color: var(--paper); }
         <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4.2 4.2L19 6.8"></path></svg><span><strong>Help with sleep, stress and cravings</strong></span></li>
       </ul>
       <p class="price-keep">And you leave knowing how to plan your own meals and workouts.</p>
-      <p class="price-note">The Rs. 5,000 for the first meeting comes off this price, so the total stays Rs. 300,000. That's about Rs. 3,300 a day. Gym membership and venue fees are not included.</p>
+      <p class="price-note">Gym or venue fees are extra, on top of the Rs. 300,000. They depend on where you train.</p>
       <a class="btn btn-block" href="https://wa.me/94706866700?text=Hi%20Haritha%2C%20I%27d%20like%20to%20see%20if%20Project%20Carve%20is%20right%20for%20me.%20(ref%3A%20price)" data-wa data-fit data-ref="price" target="_blank" rel="noreferrer">See if it fits you <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"></path></svg></a>
     </div>
   </div>
@@ -600,7 +695,7 @@ footer .brand { color: var(--paper); }
       </details>
       <details>
         <summary>Where do we train?<span aria-hidden="true"></span></summary>
-        <p>At your gym, at home, or at a partner gym in Colombo. If you'd rather train somewhere private, home sessions are an option. Gym membership and venue fees are not included.</p>
+        <p>At your gym, at home, or at a partner gym in Colombo. If you'd rather train somewhere private, home sessions are an option. Gym or venue fees are extra, on top of the program price, and depend on where you train.</p>
       </details>
       <details>
         <summary>How much time does it take each week?<span aria-hidden="true"></span></summary>
@@ -616,7 +711,7 @@ footer .brand { color: var(--paper); }
       </details>
       <details>
         <summary>How does payment work? Can I get a refund?<span aria-hidden="true"></span></summary>
-        <p>The full Rs. 300,000 is paid once, before your first session, and it isn't refundable, even if you stop early. That's why the fit check and the first meeting come first: you'll know exactly how it would work for you before you pay. The Rs. 5,000 for the first meeting comes off the price if you join.</p>
+        <p>The full Rs. 300,000 is paid once, before your first session, and it isn't refundable, even if you stop early. That's why the fit check and the first assessment come first: you'll know exactly how it would work for you before you pay.</p>
       </details>
       <details>
         <summary>What happens after the three months?<span aria-hidden="true"></span></summary>
@@ -826,7 +921,7 @@ footer .brand { color: var(--paper); }
   // Languages. The English text on the page is the key; translations.js holds Sinhala and Tamil.
   // WhatsApp messages always go out in English, so the fit-check answers keep their English text.
   document.querySelectorAll('.fit-option').forEach(function (o) { o.setAttribute('data-en', o.textContent.trim()); });
-  var I18N_SEL = 'nav a, .eyebrow, h1, h2, h3, p, li, summary, figcaption, .frame-label, .fit-option, .fit-back, .btn, .footer-inner > span, .includes li > span, .hero-fact > span';
+  var I18N_SEL = 'nav a, .eyebrow, h1, h2, h3, p, li, summary, figcaption, .frame-label, .fit-option, .fit-back, .btn, .footer-inner > span, .includes li > span, .syl-list li > span, .hero-fact > span';
   var dict = { si: {}, ta: {} };
   (window.CARVE_I18N || []).forEach(function (row) { dict.si[row[0]] = row[1]; dict.ta[row[0]] = row[2]; });
   var pieces = [];
